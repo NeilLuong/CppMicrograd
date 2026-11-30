@@ -1,0 +1,32 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# vcpkg installed dependencies
+vcpkg_installed/
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
